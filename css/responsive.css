@@ -1,0 +1,168 @@
+/* ==========================================
+   RESPONSIVE
+   Rupesh Studio v2.0
+========================================== */
+
+/* ==========================
+   Large Laptop
+========================== */
+
+@media (max-width:1200px){
+
+    html{
+
+        font-size:95%;
+
+    }
+
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width:992px){
+
+    section{
+
+        padding:90px 0;
+
+    }
+
+    .section-header{
+
+        margin-bottom:60px;
+
+    }
+
+    .section-header h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+/* ==========================
+   Mobile Navigation
+========================== */
+
+@media (max-width:768px){
+
+    .nav-links{
+
+        position:fixed;
+
+        top:80px;
+
+        right:-100%;
+
+        width:280px;
+
+        height:calc(100vh - 80px);
+
+        background:rgba(10,15,30,.98);
+
+        backdrop-filter:blur(20px);
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        align-items:flex-start;
+
+        padding:35px 25px;
+
+        gap:24px;
+
+        transition:right .35s ease;
+
+        border-left:1px solid rgba(255,255,255,.08);
+
+        z-index:999;
+
+    }
+
+    .nav-links.active{
+
+        right:0;
+
+    }
+
+    .menu-toggle{
+
+        display:flex;
+
+    }
+
+    body.menu-open{
+
+        overflow:hidden;
+
+    }
+
+}
+
+/* ==========================
+   Small Mobile
+========================== */
+
+@media (max-width:576px){
+
+    html{
+
+        font-size:90%;
+
+    }
+
+    section{
+
+        padding:70px 0;
+
+    }
+
+    .section-header h2{
+
+        font-size:2rem;
+
+    }
+
+    .primary-btn,
+
+    .secondary-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+}
+
+/* ==========================
+   Extra Small Devices
+========================== */
+
+@media (max-width:380px){
+
+    html{
+
+        font-size:87.5%;
+
+    }
+
+    .section-header h2{
+
+        font-size:1.8rem;
+
+    }
+
+}

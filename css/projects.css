@@ -1,0 +1,445 @@
+/* ==========================================
+   PROJECTS SECTION
+   Rupesh Studio v2.0
+========================================== */
+
+.projects{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ==========================
+   Projects Grid
+========================== */
+
+.projects-grid{
+
+    width:min(92%,1320px);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:32px;
+
+}
+
+/* ==========================
+   Project Card
+========================== */
+
+.project-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:24px;
+
+    padding:35px;
+
+    transition:
+    transform .25s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+
+    transform-style: preserve-3d;
+
+    will-change: transform;
+
+}
+
+.project-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        135deg,
+
+        rgba(59,130,246,.12),
+
+        transparent,
+
+        rgba(37,99,235,.10)
+
+    );
+
+    opacity:0;
+
+    transition:.45s;
+
+    pointer-events:none;
+
+}
+
+.project-card:hover{
+
+    transform:
+
+    translateY(-12px)
+
+    scale(1.02);
+
+    border-color:#3B82F6;
+
+    box-shadow:
+
+        0 25px 45px rgba(0,0,0,.35),
+
+        0 0 35px rgba(59,130,246,.28);
+
+}
+
+.project-card:hover::before{
+
+    left:150%;
+
+}
+
+/* Premium Glow */
+
+.project-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.18),
+
+        transparent
+
+    );
+
+    transform:skewX(-20deg);
+
+    transition:left .8s ease;
+
+    pointer-events:none;
+
+}
+
+/* Top Border */
+
+.project-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:var(--gradient);
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.35s ease;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:var(--primary);
+
+    box-shadow:0 25px 60px rgba(37,99,235,.18);
+
+}
+
+.project-card:hover::before{
+
+    opacity:1;
+
+}
+
+.project-card:hover::after{
+
+    transform:scaleX(1);
+
+}
+
+/* ==========================
+   Icon
+========================== */
+
+.project-icon{
+
+    width:75px;
+
+    height:75px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    font-size:30px;
+
+    background:rgba(59,130,246,.12);
+
+    color:#60A5FA;
+
+    transition:.45s ease;
+
+}
+
+.project-card:hover .project-icon{
+
+    transform:
+        rotate(12deg)
+        scale(1.12);
+
+    color:#ffffff;
+
+    background:#2563EB;
+
+    box-shadow:
+
+        0 0 25px rgba(59,130,246,.55);
+
+}
+
+/* ==========================
+   Title
+========================== */
+
+.project-card h3{
+
+    font-size:1.6rem;
+
+    margin-bottom:14px;
+
+    color:var(--white);
+
+}
+
+/* ==========================
+   Description
+========================== */
+
+.project-card p{
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================
+   Tech Stack
+========================== */
+
+.project-tech{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:28px;
+
+}
+
+.project-tech span{
+
+    display:inline-block;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    background:rgba(59,130,246,.12);
+
+    color:#93C5FD;
+
+    margin:6px;
+
+    transition:.35s ease;
+
+}
+
+.project-card:hover .project-tech span{
+
+    transform:translateY(-4px);
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+.project-tech span:nth-child(1){
+
+    transition-delay:.05s;
+
+}
+
+.project-tech span:nth-child(2){
+
+    transition-delay:.10s;
+
+}
+
+.project-tech span:nth-child(3){
+
+    transition-delay:.15s;
+
+}
+
+.project-status{
+
+    transition:.35s ease;
+
+}
+
+.project-card:hover .project-status{
+
+    transform:scale(1.05);
+
+    filter:brightness(1.15);
+
+}
+
+/* ==========================
+   Status Badge
+========================== */
+
+.project-status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+}
+
+/* Colors */
+
+.live{
+
+    background:rgba(34,197,94,.15);
+
+    color:#22C55E;
+
+}
+
+.upcoming{
+
+    background:rgba(59,130,246,.15);
+
+    color:#3B82F6;
+
+}
+
+.planning{
+
+    background:rgba(249,115,22,.15);
+
+    color:#F97316;
+
+}
+
+.idea{
+
+    background:rgba(168,85,247,.15);
+
+    color:#A855F7;
+
+}
+
+/* ==========================
+   Decorative Glow
+========================== */
+
+.projects::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+
+    height:350px;
+
+    background:rgba(59,130,246,.10);
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    top:-120px;
+
+    right:-120px;
+
+    z-index:-1;
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

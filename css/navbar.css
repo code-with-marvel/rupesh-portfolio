@@ -1,0 +1,613 @@
+/* ==========================================
+   NAVBAR
+   Rupesh Studio v2.0
+========================================== */
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    transition:all .35s ease;
+}
+
+.navbar{
+
+    max-width:1320px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:18px 30px;
+
+    background:rgba(8,16,31,.55);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    margin-top:18px;
+
+    transition:.35s ease;
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+}
+
+.logo-circle{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        #3B82F6,
+        #2563EB
+    );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-weight:700;
+
+    font-size:20px;
+
+    color:#fff;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+
+    transition:.35s ease;
+
+}
+
+.logo:hover .logo-circle{
+
+    transform:rotate(-10deg) scale(1.08);
+
+}
+
+.logo-text h2{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+.logo-text span{
+
+    display:block;
+
+    color:#94A3B8;
+
+    font-size:12px;
+
+    margin-top:2px;
+
+}
+
+/* ==========================
+   NAV LINKS
+========================== */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+}
+
+.nav-links li{
+
+    list-style:none;
+
+}
+
+.nav-links a{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:#E2E8F0;
+
+    font-weight:500;
+
+    transition:.3s ease;
+
+    padding:6px 0;
+
+}
+
+/* Underline Animation */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:#3B82F6;
+
+    transition:.35s ease;
+
+}
+
+.nav-links a:hover,
+
+.nav-links a.active{
+
+    color:#ffffff;
+
+}
+
+.nav-links a:hover::after,
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/* ==========================
+   RIGHT SIDE
+========================== */
+
+.nav-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* Theme Toggle */
+
+.theme-toggle{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    border:none;
+
+    cursor:pointer;
+
+    color:#fff;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    transition:.35s ease;
+
+}
+
+.theme-toggle:hover{
+
+    background:#3B82F6;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================
+   LOGIN BUTTON
+========================== */
+
+.login-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:13px 24px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #3B82F6,
+        #2563EB
+    );
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    overflow:hidden;
+
+    position:relative;
+
+    transition:.35s ease;
+
+    box-shadow:0 12px 30px rgba(37,99,235,.35);
+
+}
+
+/* Shine Effect */
+
+.login-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+
+    transition:.7s;
+
+}
+
+.login-btn:hover::before{
+
+    left:120%;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 20px 45px rgba(37,99,235,.45);
+
+}
+
+/* ==========================
+   MOBILE MENU
+========================== */
+
+.menu-toggle{
+
+    display:none;
+
+    width:42px;
+
+    height:42px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.08);
+
+}
+
+.menu-toggle span{
+
+    width:22px;
+
+    height:2px;
+
+    background:#fff;
+
+    position:relative;
+
+}
+
+.menu-toggle span::before,
+
+.menu-toggle span::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:22px;
+
+    height:2px;
+
+    background:#fff;
+
+    left:0;
+
+}
+
+.menu-toggle span::before{
+
+    top:-7px;
+
+}
+
+.menu-toggle span::after{
+
+    top:7px;
+
+}
+
+/* ==========================
+   SCROLLED NAVBAR
+========================== */
+
+.header.scrolled .navbar{
+
+    background:rgba(8,16,31,.92);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width:991px){
+
+    .navbar{
+
+        padding:16px 20px;
+
+    }
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .menu-toggle{
+
+        display:flex;
+
+    }
+
+    .login-btn{
+
+        display:none;
+
+    }
+
+    .logo-text span{
+
+        display:none;
+
+    }
+
+}
+/* ==========================
+   Navbar Scroll State
+========================== */
+
+.navbar.scrolled{
+
+    background:rgba(10,15,30,.95);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+
+}
+
+/* ==========================
+   Hamburger Animation
+========================== */
+
+.menu-toggle{
+
+    cursor:pointer;
+
+}
+
+.menu-toggle.active i{
+
+    transform:rotate(90deg);
+
+    transition:.3s ease;
+
+}
+
+/* ==========================================
+   PHASE 3.1.1
+   MOBILE NAVIGATION UPGRADE
+========================================== */
+
+/* Prevent body scrolling when menu is open */
+body.menu-open{
+    overflow: hidden;
+}
+
+/* ==========================
+   MOBILE NAVIGATION
+========================== */
+
+@media (max-width:991px){
+
+    .nav-links{
+
+        position: fixed;
+
+        top: 90px;
+        right: -100%;
+
+        width: 300px;
+        height: calc(100vh - 90px);
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+
+        gap: 35px;
+
+        padding: 50px 30px;
+
+        background: rgba(8,16,31,.98);
+
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+
+        border-left: 1px solid rgba(255,255,255,.08);
+
+        transition: right .35s ease;
+
+        z-index: 999;
+    }
+
+    /* Open Menu */
+
+    .nav-links.active{
+
+        right: 0;
+
+    }
+
+    .nav-links li{
+
+        width:100%;
+        text-align:center;
+
+    }
+
+    .nav-links a{
+
+        display:block;
+
+        font-size:18px;
+
+        padding:12px;
+
+    }
+
+}
+
+/* ==========================================
+   PHASE 3.3
+   PREMIUM NAVBAR
+========================================== */
+
+/* ==========================
+   OVERLAY
+========================== */
+
+.nav-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s ease;
+
+    z-index:998;
+
+}
+
+.nav-overlay.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ==========================
+   HAMBURGER ANIMATION
+========================== */
+
+.menu-toggle span{
+
+    transition:.35s ease;
+
+}
+
+.menu-toggle span::before,
+
+.menu-toggle span::after{
+
+    transition:.35s ease;
+
+}
+
+.menu-toggle.active span{
+
+    background:transparent;
+
+}
+
+.menu-toggle.active span::before{
+
+    top:0;
+
+    transform:rotate(45deg);
+
+}
+
+.menu-toggle.active span::after{
+
+    top:0;
+
+    transform:rotate(-45deg);
+
+}

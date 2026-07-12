@@ -1,0 +1,86 @@
+/* ==========================================
+   CUSTOM CURSOR
+   Rupesh Studio v2.0
+========================================== */
+
+.cursor{
+
+    position:fixed;
+
+    width:14px;
+    height:14px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    z-index:999999;
+
+    transition:
+        width .25s ease,
+        height .25s ease,
+        background .25s ease,
+        transform .08s linear;
+
+    box-shadow:
+        0 0 15px rgba(59,130,246,.6);
+
+}
+
+.cursor-outline{
+
+    position:fixed;
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(59,130,246,.5);
+
+    pointer-events:none;
+
+    transform:translate(-50%,-50%);
+
+    z-index:999998;
+
+    transition:
+        width .25s ease,
+        height .25s ease,
+        border-color .25s ease,
+        transform .15s ease;
+
+}
+
+.cursor.active{
+
+    width:22px;
+    height:22px;
+
+}
+
+.cursor-outline.active{
+
+    width:60px;
+    height:60px;
+
+    border-color:var(--primary);
+
+}
+
+/* Disable on touch devices */
+
+@media (hover:none){
+
+    .cursor,
+    .cursor-outline{
+
+        display:none;
+
+    }
+
+}
