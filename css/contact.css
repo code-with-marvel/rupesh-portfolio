@@ -256,6 +256,26 @@
 
 }
 
+/* ==========================================
+   CONTACT BUTTON STATES
+========================================== */
+
+.contact-form button[type="submit"]{
+
+    transition:all .3s ease;
+
+}
+
+.contact-form button[type="submit"]:disabled{
+
+    opacity:.75;
+
+    cursor:not-allowed;
+
+    transform:scale(.98);
+
+}
+
 .contact-form .primary-btn::before{
 
     content:"";

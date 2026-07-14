@@ -40,3 +40,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+/* ==========================================
+   EMAILJS INITIALIZE
+========================================== */
+
+emailjs.init({
+
+    publicKey:"m52wOvbHxGV7OUpnR"
+
+});

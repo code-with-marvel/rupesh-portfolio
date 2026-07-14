@@ -14,13 +14,11 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>Rupesh Studio | Building AI-powered software for tomorrow.</title>
+<title>Rupesh Studio | AI-Powered Software Developer & Full Stack Portfolio</title>
 
-    <meta name="description"
-          content="Official portfolio of Rupesh Studio. Building AI-powered software, web applications, and future-ready digital solutions.">
-
-    <meta name="keywords"
-          content="Rupesh Studio, Portfolio, AI Software, Web Developer, CSC Software">
+<meta
+    name="description"
+    content="Rupesh Studio is the portfolio of Rupesh, a Full Stack Developer building modern websites, AI-powered software, automation tools, and business solutions for companies and CSC centres.">
 
     <meta name="author"
           content="Rupesh">
@@ -44,13 +42,13 @@
       content="Building modern websites, AI-powered software, automation tools, and business solutions.">
 
 <meta property="og:url"
-      content="https://your-domain.com/">
+      content="https://code-with-marvel.github.io/rupesh-portfolio/">
 
 <meta property="og:site_name"
       content="Rupesh Studio">
 
 <meta property="og:image"
-      content="https://your-domain.com/images/og-image.jpg">
+      content="https://code-with-marvel.github.io/rupesh-portfolio/Images/og-image.jpg">
 
       <!-- ==========================================
      X (TWITTER) CARD
@@ -126,6 +124,8 @@
       type="image/png"
       sizes="512x512"
       href="images/android-chrome-512x512.png">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
 
 </head>
 
@@ -266,7 +266,7 @@
         <!-- Right Side -->
 
         <button class="theme-toggle"
-        aria-label="Toggle Theme">
+        aria-label="Toggle dark and light mode">
 
             <i class="fa-solid fa-moon"></i>
 
@@ -281,7 +281,8 @@
 
             </a>
 
-            <div class="menu-toggle">
+            <div  class="menu-toggle"
+                    aria-label="Open navigation menu">
 
                 <span></span>
 
@@ -443,10 +444,12 @@
                     <div class="profile-image">
 
                         <img
-                            src="Images/813hIf-biqL.png"
-                            alt="Rupesh Profile"
-                            loading="lazy"
-                            decoding="async">
+                        src="images/813hIf-biqL.png"
+                        alt="Portrait of Rupesh, Software Developer and Founder of Rupesh Studio"
+                        loading="lazy"
+                        decoding="async"
+                        width="170"
+                        height="170">
 
                     </div>
 
@@ -1237,20 +1240,36 @@
 
         <!-- Right -->
 
-        <form class="contact-form reveal-right">
+        <form  id="contact-form" class="contact-form reveal-right">
 
             <div class="input-group">
 
-                <input
-                    type="text"
-                    placeholder="Your Name"
-                    required>
+             <label for="name">
 
-            </div>
+                 Your Name
+
+            </label>
+
+    <input
+    id="name"
+    name="name"
+    type="text"
+    placeholder="Your Name"
+    required>
+
+</div>
 
             <div class="input-group">
 
+                <label for="email">
+
+                    Email Address
+
+                </label>
+
                 <input
+                    id="email"
+                    name="email"
                     type="email"
                     placeholder="Email Address"
                     required>
@@ -1259,16 +1278,32 @@
 
             <div class="input-group">
 
-                <input
-                    type="text"
-                    placeholder="Subject"
-                    required>
+    <label for="subject">
 
-            </div>
+        Subject
+
+    </label>
+
+    <input
+        id="subject"
+        name="subject"
+        type="text"
+        placeholder="Subject"
+        required>
+
+</div>
 
             <div class="input-group">
 
+                <label for="message">
+
+                    Your Message
+
+                </label>
+
                 <textarea
+                    id="message"
+                    name="message"
                     rows="6"
                     placeholder="Write your message..."
                     required></textarea>
@@ -1435,11 +1470,19 @@
 <script defer src="js/footer.js"></script>
 <script defer src="js/greeting.js"></script>
 
+<!-- EmailJS Library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- Contact Form -->
+<script defer src="js/contact.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+
 <div class="cursor"></div>
 
 <div class="cursor-outline"></div>
 
-<button class="scroll-top" aria-label="Back to Top">
+<button id="scroll-top" class="scroll-top" aria-label="Back to Top">
 
     <i class="fa-solid fa-arrow-up"></i>
 
